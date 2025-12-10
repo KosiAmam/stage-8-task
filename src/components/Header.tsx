@@ -16,8 +16,8 @@ export const Header: React.FC = () => {
   const tabs = ['Buy', 'Rent', 'Sell'] as const;
 
   return (
-    <header className="sticky top-0 z-50 h-20 bg-[#f3f3f3] w-full">
-      <div className="h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+    <header className="sticky top-0 z-50 h-[76px] bg-white border-b border-gray-100 w-full flex items-center justify-center px-4 sm:px-8 transition-all">
+      <div className="w-full max-w-7xl flex items-center justify-between">
         
         {/* Left: Logo */}
         <div className="shrink-0">
